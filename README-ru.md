@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-kinematics-v5.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки в МГТУ им. Н. Э. Баумана. Направление развития — Robotics ML и Deep Learning. Минималистичный кинематический рисунок чёрным на белом." width="100%">
+  <img src="assets/header-representations-v7.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки в МГТУ им. Н. Э. Баумана. Направление развития — Robotics ML и Deep Learning. Карты признаков, геометрия латентного пространства и представления данных чёрным на белом." width="100%">
 </p>
 
 <p align="center">
@@ -72,7 +72,7 @@
 ## Основной стек
 
 <p>
-  <img src="assets/core-stack-white-v4.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
+  <img src="assets/core-stack-transparent-v7.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
 </p>
 
 - **Машинное обучение:** разработка признаков, временная валидация, калибровка, оценка редких событий, XGBoost и объяснение моделей с SHAP.

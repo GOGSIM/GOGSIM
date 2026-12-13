@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-kinematics-v5.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science at BMSTU. Exploring Robotics ML and Deep Learning. Minimal black-on-white kinematics study." width="100%">
+  <img src="assets/header-representations-v7.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science at BMSTU. Exploring Robotics ML and Deep Learning. Feature maps, latent geometry and data representations in black on white." width="100%">
 </p>
 
 <p align="center">
@@ -72,7 +72,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 ## Core stack
 
 <p>
-  <img src="assets/core-stack-white-v4.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
+  <img src="assets/core-stack-transparent-v7.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
 </p>
 
 - **Machine learning:** feature engineering, temporal validation, calibration, rare-event evaluation, XGBoost, and model explanations with SHAP.
