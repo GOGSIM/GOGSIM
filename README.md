@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Semen Avilov — Applied ML / Python Backend. Mathematics and Computer Science. Data to model to API." width="100%">
+  <img src="assets/header-ml-engineer.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
 </p>
 
 <p align="center">
@@ -7,17 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="mailto:advencher2007@mail.ru"><img src="assets/contact-email.svg" alt="Email: advencher2007@mail.ru" height="30"></a>
-  <a href="https://github.com/GOGSIM?tab=repositories"><img src="assets/contact-repositories.svg" alt="Explore my repositories" height="30"></a>
+  <a href="mailto:advencher2007@mail.ru">Email</a> · <a href="https://github.com/GOGSIM?tab=repositories">Repositories</a>
 </p>
 
 ## About me
 
-I'm **Semen Avilov**, a **Mathematics and Computer Science** student at **Bauman Moscow State Technical University**.
+I'm **Semen Avilov**, an **ML Engineer with a Python backend background** and a **Mathematics and Computer Science** student at **Bauman Moscow State Technical University**.
 
 I build **applied machine learning projects and Python backend systems**, working across data preparation, feature engineering, model evaluation, and API integration. I enjoy the engineering work that turns an experiment into a usable application: clear contracts, reproducible pipelines, and results that can be inspected.
 
-My longer-term interests are **Robotics ML and Physical AI**.
+My development direction is **Deep Learning, Robotics ML, and Physical AI**, building on practical ML projects and a mathematical foundation.
 
 ## Featured projects
 
@@ -37,12 +36,12 @@ My longer-term interests are **Robotics ML and Physical AI**.
 
 <p><code>Python</code> <code>pandas</code> <code>scikit-learn</code> <code>FastAPI</code></p>
 
-<p><a href="https://github.com/GOGSIM/road-risk-intelligence"><strong>Explore repository ↗</strong></a> · <a href="https://github.com/GOGSIM/road-risk-intelligence/blob/main/README-ml.md">ML study</a></p>
+<p><a href="https://github.com/GOGSIM/road-risk-intelligence"><strong>Repository</strong></a> · <a href="https://github.com/GOGSIM/road-risk-intelligence/blob/main/README-ml.md">ML study</a></p>
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/freight-radar.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%">
+<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%"></a>
 
 <h3>Freight Disruption Radar</h3>
 
@@ -54,7 +53,7 @@ My longer-term interests are **Robotics ML and Physical AI**.
 
 <p><code>Python</code> <code>FastAPI</code> <code>ETL</code> <code>scikit-learn</code></p>
 
-<p><strong>Private repository</strong> · Project overview</p>
+<p><a href="https://github.com/GOGSIM/freight-disruption-radar"><strong>Repository</strong></a> · <a href="https://github.com/GOGSIM/freight-disruption-radar/blob/main/README-ML.md">ML study</a></p>
 
 </td>
 </tr>
@@ -75,16 +74,23 @@ My longer-term interests are **Robotics ML and Physical AI**.
   <img src="assets/stack-python.svg" alt="Python" height="30">
   <img src="assets/stack-sklearn.svg" alt="scikit-learn" height="30">
   <img src="assets/stack-pandas.svg" alt="pandas / NumPy" height="30">
+  <img src="assets/stack-xgboost.svg" alt="XGBoost" height="30">
+  <img src="assets/stack-tensorflow.svg" alt="TensorFlow / Keras" height="30">
   <img src="assets/stack-fastapi.svg" alt="FastAPI / Flask" height="30">
   <img src="assets/stack-sql.svg" alt="SQL / PostgreSQL" height="30">
   <img src="assets/stack-mongo.svg" alt="MongoDB" height="30">
+  <img src="assets/stack-redis.svg" alt="Redis" height="30">
   <img src="assets/stack-docker.svg" alt="Docker / Git" height="30">
+  <img src="assets/stack-pytest.svg" alt="pytest" height="30">
+  <img src="assets/stack-cpp.svg" alt="C / C++ coursework" height="30">
 </p>
 
-- **Applied ML:** feature engineering, temporal validation, calibration, rare-event evaluation, and reproducible experiments.
-- **Backend & data:** Python APIs, ETL pipelines, database integration, validation, and testing.
+- **Machine learning:** feature engineering, temporal validation, calibration, rare-event evaluation, XGBoost, and model explanations with SHAP.
+- **Deep learning & computer vision:** TensorFlow/Keras, VGG16 transfer learning, and image preprocessing in an educational CV project.
+- **Backend & data:** Python APIs, Pydantic/OpenAPI, ETL pipelines, PostgreSQL, MongoDB, Redis, and pytest.
+- **Delivery & reproducibility:** Docker, Git, CI workflows, versioned model artifacts, and reproducible experiments.
 - **Engineering foundations:** mathematics, algorithms, data structures, and C/C++ coursework.
 
 ---
 
-<p align="center"><sub>Applied ML · Python Backend · Engineering foundations</sub></p>
+<p align="center"><sub>ML Engineer · Python Backend · Deep Learning & Robotics direction</sub></p>

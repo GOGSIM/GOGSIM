@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Семён Авилов — прикладное машинное обучение и Python backend. Математика и компьютерные науки. От данных к модели и API." width="100%">
+  <img src="assets/header-ml-engineer.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки. Развитие в Deep Learning и Robotics ML." width="100%">
 </p>
 
 <p align="center">
@@ -7,17 +7,16 @@
 </p>
 
 <p align="center">
-  <a href="mailto:advencher2007@mail.ru"><img src="assets/contact-email.svg" alt="Email: advencher2007@mail.ru" height="30"></a>
-  <a href="https://github.com/GOGSIM?tab=repositories"><img src="assets/contact-repositories.svg" alt="Посмотреть мои репозитории" height="30"></a>
+  <a href="mailto:advencher2007@mail.ru">Email</a> · <a href="https://github.com/GOGSIM?tab=repositories">Репозитории</a>
 </p>
 
 ## Обо мне
 
-Я **Семён Авилов**, студент направления **«Математика и компьютерные науки» МГТУ им. Н. Э. Баумана**.
+Я **Семён Авилов**, **ML Engineer с опытом Python backend** и студент направления **«Математика и компьютерные науки» МГТУ им. Н. Э. Баумана**.
 
 Создаю **проекты в области прикладного машинного обучения и бэкенд-системы на Python**: готовлю данные, разрабатываю признаки, оцениваю модели и интегрирую их через API. Мне интересна инженерная работа, которая превращает эксперимент в удобное приложение: понятные контракты, воспроизводимые пайплайны и результаты, которые можно проверить.
 
-В дальнейшем хочу развиваться в **Robotics ML и Physical AI**.
+Моё направление развития — **Deep Learning, Robotics ML и Physical AI**, с опорой на практические ML-проекты и математический фундамент.
 
 ## Основные проекты
 
@@ -37,12 +36,12 @@
 
 <p><code>Python</code> <code>pandas</code> <code>scikit-learn</code> <code>FastAPI</code></p>
 
-<p><a href="https://github.com/GOGSIM/road-risk-intelligence"><strong>Открыть репозиторий ↗</strong></a> · <a href="https://github.com/GOGSIM/road-risk-intelligence/blob/main/README-ml.md">ML-исследование</a></p>
+<p><a href="https://github.com/GOGSIM/road-risk-intelligence"><strong>Репозиторий</strong></a> · <a href="https://github.com/GOGSIM/road-risk-intelligence/blob/main/README-ml.md">ML-исследование</a></p>
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/freight-radar.png" alt="Freight Disruption Radar — концептуальная монохромная схема грузового маршрута в обход опасной зоны" width="100%">
+<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar.png" alt="Freight Disruption Radar — концептуальная монохромная схема грузового маршрута в обход опасной зоны" width="100%"></a>
 
 <h3>Freight Disruption Radar</h3>
 
@@ -54,7 +53,7 @@
 
 <p><code>Python</code> <code>FastAPI</code> <code>ETL</code> <code>scikit-learn</code></p>
 
-<p><strong>Приватный репозиторий</strong> · Обзор проекта</p>
+<p><a href="https://github.com/GOGSIM/freight-disruption-radar"><strong>Репозиторий</strong></a> · <a href="https://github.com/GOGSIM/freight-disruption-radar/blob/main/README-ML.md">ML-исследование</a></p>
 
 </td>
 </tr>
@@ -75,16 +74,23 @@
   <img src="assets/stack-python.svg" alt="Python" height="30">
   <img src="assets/stack-sklearn.svg" alt="scikit-learn" height="30">
   <img src="assets/stack-pandas.svg" alt="pandas / NumPy" height="30">
+  <img src="assets/stack-xgboost.svg" alt="XGBoost" height="30">
+  <img src="assets/stack-tensorflow.svg" alt="TensorFlow / Keras" height="30">
   <img src="assets/stack-fastapi.svg" alt="FastAPI / Flask" height="30">
   <img src="assets/stack-sql.svg" alt="SQL / PostgreSQL" height="30">
   <img src="assets/stack-mongo.svg" alt="MongoDB" height="30">
+  <img src="assets/stack-redis.svg" alt="Redis" height="30">
   <img src="assets/stack-docker.svg" alt="Docker / Git" height="30">
+  <img src="assets/stack-pytest.svg" alt="pytest" height="30">
+  <img src="assets/stack-cpp.svg" alt="C / C++ coursework" height="30">
 </p>
 
-- **Applied ML:** разработка признаков, временная валидация, калибровка, оценка редких событий и воспроизводимые эксперименты.
-- **Backend и данные:** Python API, ETL-пайплайны, интеграция с базами данных, валидация и тестирование.
+- **Машинное обучение:** разработка признаков, временная валидация, калибровка, оценка редких событий, XGBoost и объяснение моделей с SHAP.
+- **Deep Learning и Computer Vision:** TensorFlow/Keras, transfer learning на VGG16 и обработка изображений в учебном CV-проекте.
+- **Backend и данные:** Python API, Pydantic/OpenAPI, ETL-пайплайны, PostgreSQL, MongoDB, Redis и pytest.
+- **Поставка и воспроизводимость:** Docker, Git, CI, версионирование артефактов моделей и воспроизводимые эксперименты.
 - **Инженерный фундамент:** математика, алгоритмы, структуры данных и университетская практика C/C++.
 
 ---
 
-<p align="center"><sub>Applied ML · Python Backend · Инженерный фундамент</sub></p>
+<p align="center"><sub>ML Engineer · Python Backend · Развитие в Deep Learning и Robotics</sub></p>
