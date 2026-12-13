@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="assets/header-bw-v3.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки. Развитие в Deep Learning и Robotics ML." width="100%">
+  <img src="assets/header-white-v4.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки. Развитие в Deep Learning и Robotics ML." width="100%">
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>Русский</strong>
+  <a href="README.md">English</a> · <strong>Russian</strong>
 </p>
 
 <p align="center">
-  <a href="mailto:advencher2007@mail.ru">Email</a> · <a href="https://github.com/GOGSIM?tab=repositories">Репозитории</a>
+  <a href="mailto:advencher2007@mail.ru"><img src="assets/button-email-white-v4.svg" alt="Email: advencher2007@mail.ru — написать письмо" width="290" height="56"></a>
+  <a href="https://github.com/GOGSIM?tab=repositories"><img src="assets/button-repositories-white-v4.svg" alt="Repositories — посмотреть мои проекты" width="290" height="56"></a>
 </p>
 
 ## Обо мне
@@ -24,7 +25,7 @@
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk-bw-v3.png" alt="Road Risk Intelligence — концептуальная монохромная схема городской сети перекрёстков" width="100%"></a>
+<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk-white-v4.png" alt="Road Risk Intelligence — концептуальная монохромная схема городской сети перекрёстков" width="100%"></a>
 
 <h3>Road Accident Risk Intelligence</h3>
 
@@ -41,7 +42,7 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar-bw-v3.png" alt="Freight Disruption Radar — концептуальная монохромная схема грузового маршрута в обход опасной зоны" width="100%"></a>
+<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar-white-v4.png" alt="Freight Disruption Radar — концептуальная монохромная схема грузового маршрута в обход опасной зоны" width="100%"></a>
 
 <h3>Freight Disruption Radar</h3>
 
@@ -71,7 +72,7 @@
 ## Основной стек
 
 <p>
-  <img src="assets/core-stack-bw.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
+  <img src="assets/core-stack-white-v4.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
 </p>
 
 - **Машинное обучение:** разработка признаков, временная валидация, калибровка, оценка редких событий, XGBoost и объяснение моделей с SHAP.

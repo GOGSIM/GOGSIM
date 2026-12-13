@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="assets/header-bw-v3.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
+  <img src="assets/header-white-v4.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README-ru.md">Русский</a>
+  <strong>English</strong> · <a href="README-ru.md">Russian</a>
 </p>
 
 <p align="center">
-  <a href="mailto:advencher2007@mail.ru">Email</a> · <a href="https://github.com/GOGSIM?tab=repositories">Repositories</a>
+  <a href="mailto:advencher2007@mail.ru"><img src="assets/button-email-white-v4.svg" alt="Email: advencher2007@mail.ru" width="290" height="56"></a>
+  <a href="https://github.com/GOGSIM?tab=repositories"><img src="assets/button-repositories-white-v4.svg" alt="Repositories — browse my projects" width="290" height="56"></a>
 </p>
 
 ## About me
@@ -24,7 +25,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk-bw-v3.png" alt="Road Risk Intelligence — monochrome conceptual illustration of an urban intersection network" width="100%"></a>
+<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk-white-v4.png" alt="Road Risk Intelligence — monochrome conceptual illustration of an urban intersection network" width="100%"></a>
 
 <h3>Road Accident Risk Intelligence</h3>
 
@@ -41,7 +42,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar-bw-v3.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%"></a>
+<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar-white-v4.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%"></a>
 
 <h3>Freight Disruption Radar</h3>
 
@@ -71,7 +72,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 ## Core stack
 
 <p>
-  <img src="assets/core-stack-bw.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
+  <img src="assets/core-stack-white-v4.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
 </p>
 
 - **Machine learning:** feature engineering, temporal validation, calibration, rare-event evaluation, XGBoost, and model explanations with SHAP.
