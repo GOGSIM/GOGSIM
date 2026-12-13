@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-white-v4.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки. Развитие в Deep Learning и Robotics ML." width="100%">
+  <img src="assets/header-kinematics-v5.png" alt="Семён Авилов — ML Engineer и Python backend. Математика и компьютерные науки в МГТУ им. Н. Э. Баумана. Направление развития — Robotics ML и Deep Learning. Минималистичный кинематический рисунок чёрным на белом." width="100%">
 </p>
 
 <p align="center">

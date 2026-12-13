@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-white-v4.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
+  <img src="assets/header-kinematics-v5.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science at BMSTU. Exploring Robotics ML and Deep Learning. Minimal black-on-white kinematics study." width="100%">
 </p>
 
 <p align="center">
