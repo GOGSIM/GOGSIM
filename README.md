@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-ml-engineer.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
+  <img src="assets/header-bw-v3.png" alt="Semen Avilov — ML Engineer / Python Backend. Mathematics and Computer Science. Towards Deep Learning and Robotics ML." width="100%">
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk.png" alt="Road Risk Intelligence — monochrome conceptual illustration of an urban intersection network" width="100%"></a>
+<a href="https://github.com/GOGSIM/road-risk-intelligence"><img src="assets/road-risk-bw-v3.png" alt="Road Risk Intelligence — monochrome conceptual illustration of an urban intersection network" width="100%"></a>
 
 <h3>Road Accident Risk Intelligence</h3>
 
@@ -41,7 +41,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%"></a>
+<a href="https://github.com/GOGSIM/freight-disruption-radar"><img src="assets/freight-radar-bw-v3.png" alt="Freight Disruption Radar — monochrome conceptual illustration of freight routing around a hazard" width="100%"></a>
 
 <h3>Freight Disruption Radar</h3>
 
@@ -71,18 +71,7 @@ My development direction is **Deep Learning, Robotics ML, and Physical AI**, bui
 ## Core stack
 
 <p>
-  <img src="assets/stack-python.svg" alt="Python" height="30">
-  <img src="assets/stack-sklearn.svg" alt="scikit-learn" height="30">
-  <img src="assets/stack-pandas.svg" alt="pandas / NumPy" height="30">
-  <img src="assets/stack-xgboost.svg" alt="XGBoost" height="30">
-  <img src="assets/stack-tensorflow.svg" alt="TensorFlow / Keras" height="30">
-  <img src="assets/stack-fastapi.svg" alt="FastAPI / Flask" height="30">
-  <img src="assets/stack-sql.svg" alt="SQL / PostgreSQL" height="30">
-  <img src="assets/stack-mongo.svg" alt="MongoDB" height="30">
-  <img src="assets/stack-redis.svg" alt="Redis" height="30">
-  <img src="assets/stack-docker.svg" alt="Docker / Git" height="30">
-  <img src="assets/stack-pytest.svg" alt="pytest" height="30">
-  <img src="assets/stack-cpp.svg" alt="C / C++ coursework" height="30">
+  <img src="assets/core-stack-bw.svg" alt="Python; scikit-learn; pandas / NumPy; XGBoost; TensorFlow / Keras; FastAPI / Flask; SQL / PostgreSQL; MongoDB; Redis; Docker / Git; pytest; C / C++" width="100%">
 </p>
 
 - **Machine learning:** feature engineering, temporal validation, calibration, rare-event evaluation, XGBoost, and model explanations with SHAP.
